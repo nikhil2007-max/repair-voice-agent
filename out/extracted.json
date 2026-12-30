@@ -1,0 +1,60 @@
+[
+  {
+    "customer_id": "C03",
+    "intent": "not_available",
+    "urgent": false
+  },
+  {
+    "customer_id": "C04",
+    "intent": "proceed",
+    "appliance": "fridge",
+    "problem": "My fridge is not cooling",
+    "landmark": "Near Hanuman temple",
+    "preferred_slot": "S3",
+    "time_confidence": "vague",
+    "urgent": false
+  },
+  {
+    "customer_id": "C05",
+    "intent": "proceed",
+    "appliance": "washing machine",
+    "problem": "Washing machine is not spinning",
+    "landmark": "Opposite City Hospital",
+    "time_confidence": "clear",
+    "urgent": false,
+    "preferred_slot": "S4"
+  },
+  {
+    "customer_id": "C06",
+    "intent": "proceed",
+    "appliance": "AC",
+    "problem": "There is a burning smell from my AC",
+    "urgent": true
+  },
+  {
+    "customer_id": "C07",
+    "intent": "proceed",
+    "appliance": "microwave",
+    "problem": "Microwave is not heating",
+    "landmark": "Behind the post office",
+    "preferred_slot": "S3",
+    "time_confidence": "clear",
+    "urgent": false,
+    "question": "How much will the repair cost?"
+  },
+  {
+    "customer_id": "C08",
+    "intent": "do_not_call",
+    "urgent": false
+  },
+  {
+    "customer_id": "C09",
+    "intent": "proceed",
+    "appliance": "AC",
+    "problem": "AC thanda nahi kar raha",
+    "landmark": "SBI bank ke paas",
+    "preferred_slot": "S4",
+    "time_confidence": "clear",
+    "urgent": false
+  }
+]

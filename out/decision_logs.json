@@ -1,0 +1,100 @@
+[
+  {
+    "customer_id": "C10",
+    "decision": "slot freed",
+    "reason": "Customer cancelled",
+    "sent_to_human": false,
+    "visit_date": "2026-12-30"
+  },
+  {
+    "customer_id": "C01",
+    "decision": "hold: do not dispatch",
+    "reason": "Customer pressed a wrong key twice; confirm manually before dispatch",
+    "sent_to_human": true,
+    "visit_date": "2026-12-30"
+  },
+  {
+    "customer_id": "C02",
+    "decision": "hold: do not dispatch",
+    "reason": "Customer did not answer twice; confirm manually before dispatch",
+    "sent_to_human": true,
+    "visit_date": "2026-12-30"
+  },
+  {
+    "customer_id": "C03",
+    "decision": "hold: do not dispatch",
+    "reason": "Pressed 1 but then said they will not be home",
+    "sent_to_human": true,
+    "visit_date": "2026-12-30"
+  },
+  {
+    "customer_id": "C04",
+    "decision": "hold: do not dispatch",
+    "reason": "Time preference is unclear; confirm an exact slot",
+    "sent_to_human": true,
+    "visit_date": "2026-12-30"
+  },
+  {
+    "customer_id": "C05",
+    "decision": "moved",
+    "reason": "Moved from 11:00-13:00 at customer's request",
+    "sent_to_human": false,
+    "visit_date": "2026-12-30"
+  },
+  {
+    "customer_id": "C06",
+    "decision": "hold: do not dispatch",
+    "reason": "Safety risk reported (burning/smoke/shock); call now",
+    "sent_to_human": true,
+    "visit_date": "2026-12-30"
+  },
+  {
+    "customer_id": "C07",
+    "decision": "confirmed",
+    "reason": "Customer confirmed the booked slot",
+    "sent_to_human": true,
+    "visit_date": "2026-12-30"
+  },
+  {
+    "customer_id": "C08",
+    "decision": "hold: do not dispatch",
+    "reason": "Asked not to be called; check if the visit still stands using a non-automated channel",
+    "sent_to_human": true,
+    "visit_date": "2026-12-30"
+  },
+  {
+    "customer_id": "C09",
+    "decision": "confirmed",
+    "reason": "Customer confirmed the booked slot",
+    "sent_to_human": false,
+    "visit_date": "2026-12-30"
+  },
+  {
+    "customer_id": "W01",
+    "decision": "booked from waiting list",
+    "reason": "Waiting list priority 1, confirmed on call",
+    "sent_to_human": false,
+    "visit_date": "2026-12-30"
+  },
+  {
+    "customer_id": "W02",
+    "decision": "stays off schedule",
+    "reason": "Did not confirm the offered slot",
+    "sent_to_human": false,
+    "visit_date": "2026-12-30"
+  },
+  {
+    "customer_id": "W03",
+    "decision": "booked from waiting list",
+    "reason": "Waiting list priority 3, confirmed on call",
+    "sent_to_human": false,
+    "visit_date": "2026-12-30"
+  },
+  {
+    "customer_id": "W04",
+    "decision": "still waiting",
+    "reason": "No open slot matched their preference",
+    "sent_to_human": false,
+    "visit_date": "2026-12-30"
+  }
+]

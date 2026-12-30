@@ -1,0 +1,311 @@
+[
+  {
+    "customer_id": "C01",
+    "turns": [
+      {
+        "who": "agent",
+        "text": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "who": "customer",
+        "text": "[key 7]"
+      },
+      {
+        "who": "agent",
+        "text": "Sorry, that is not a valid option."
+      },
+      {
+        "who": "agent",
+        "text": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "who": "customer",
+        "text": "[key 7]"
+      },
+      {
+        "who": "agent",
+        "text": "Sorry, that is not a valid option."
+      }
+    ]
+  },
+  {
+    "customer_id": "C02",
+    "turns": [
+      {
+        "who": "agent",
+        "text": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "who": "agent",
+        "text": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+      }
+    ]
+  },
+  {
+    "customer_id": "C03",
+    "turns": [
+      {
+        "who": "agent",
+        "text": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "who": "customer",
+        "text": "[key 1]"
+      },
+      {
+        "who": "agent",
+        "text": "Thank you, your visit is noted as confirmed."
+      },
+      {
+        "who": "agent",
+        "text": "Please tell me the appliance problem, a landmark and your preferred time."
+      },
+      {
+        "who": "customer",
+        "text": "Actually, I will not be home"
+      },
+      {
+        "who": "agent",
+        "text": "Noted. A person will check what you would like to do."
+      }
+    ]
+  },
+  {
+    "customer_id": "C04",
+    "turns": [
+      {
+        "who": "agent",
+        "text": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "who": "customer",
+        "text": "[key 3]"
+      },
+      {
+        "who": "agent",
+        "text": "Sure, let us find a new time."
+      },
+      {
+        "who": "agent",
+        "text": "Please tell me the appliance problem, a landmark and your preferred time."
+      },
+      {
+        "who": "customer",
+        "text": "My fridge is not cooling. Near Hanuman temple. Come sometime after lunch, maybe"
+      }
+    ]
+  },
+  {
+    "customer_id": "C05",
+    "turns": [
+      {
+        "who": "agent",
+        "text": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "who": "customer",
+        "text": "[key 3]"
+      },
+      {
+        "who": "agent",
+        "text": "Sure, let us find a new time."
+      },
+      {
+        "who": "agent",
+        "text": "Please tell me the appliance problem, a landmark and your preferred time."
+      },
+      {
+        "who": "customer",
+        "text": "Washing machine is not spinning. Opposite City Hospital. Come at 9 am"
+      },
+      {
+        "who": "agent",
+        "text": "09:00-11:00 is full. Available: 14:00-16:00, 16:00-18:00"
+      },
+      {
+        "who": "customer",
+        "text": "Okay, 4 pm then"
+      }
+    ]
+  },
+  {
+    "customer_id": "C06",
+    "turns": [
+      {
+        "who": "agent",
+        "text": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "who": "customer",
+        "text": "[key 1]"
+      },
+      {
+        "who": "agent",
+        "text": "Thank you, your visit is noted as confirmed."
+      },
+      {
+        "who": "agent",
+        "text": "Please tell me the appliance problem, a landmark and your preferred time."
+      },
+      {
+        "who": "customer",
+        "text": "There is a burning smell from my AC"
+      },
+      {
+        "who": "agent",
+        "text": "Please switch off the appliance, unplug it only if it is safe, and do not use it. A person will call you right away."
+      }
+    ]
+  },
+  {
+    "customer_id": "C07",
+    "turns": [
+      {
+        "who": "agent",
+        "text": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "who": "customer",
+        "text": "[key 1]"
+      },
+      {
+        "who": "agent",
+        "text": "Thank you, your visit is noted as confirmed."
+      },
+      {
+        "who": "agent",
+        "text": "Please tell me the appliance problem, a landmark and your preferred time."
+      },
+      {
+        "who": "customer",
+        "text": "Microwave is not heating. Behind the post office. 2 pm is fine"
+      },
+      {
+        "who": "customer",
+        "text": "How much will the repair cost?"
+      },
+      {
+        "who": "agent",
+        "text": "I do not have that information. I will pass it to our team."
+      }
+    ]
+  },
+  {
+    "customer_id": "C08",
+    "turns": [
+      {
+        "who": "agent",
+        "text": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "who": "customer",
+        "text": "[key 1]"
+      },
+      {
+        "who": "agent",
+        "text": "Thank you, your visit is noted as confirmed."
+      },
+      {
+        "who": "agent",
+        "text": "Please tell me the appliance problem, a landmark and your preferred time."
+      },
+      {
+        "who": "customer",
+        "text": "Do not call me again"
+      },
+      {
+        "who": "agent",
+        "text": "Understood. We will not make automated calls to you again."
+      }
+    ]
+  },
+  {
+    "customer_id": "C09",
+    "turns": [
+      {
+        "who": "agent",
+        "text": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "who": "customer",
+        "text": "[key 1]"
+      },
+      {
+        "who": "agent",
+        "text": "Thank you, your visit is noted as confirmed."
+      },
+      {
+        "who": "agent",
+        "text": "Please tell me the appliance problem, a landmark and your preferred time."
+      },
+      {
+        "who": "customer",
+        "text": "AC thanda nahi kar raha. SBI bank ke paas. Shaam 4 baje aana"
+      }
+    ]
+  },
+  {
+    "customer_id": "C10",
+    "turns": [
+      {
+        "who": "agent",
+        "text": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "who": "customer",
+        "text": "[key 2]"
+      },
+      {
+        "who": "agent",
+        "text": "Your visit is cancelled. Call us any time to book again."
+      }
+    ]
+  },
+  {
+    "customer_id": "W01",
+    "turns": [
+      {
+        "who": "agent",
+        "text": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "who": "customer",
+        "text": "[key 1]"
+      },
+      {
+        "who": "agent",
+        "text": "Thank you, your visit is noted as confirmed."
+      }
+    ]
+  },
+  {
+    "customer_id": "W02",
+    "turns": [
+      {
+        "who": "agent",
+        "text": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "who": "agent",
+        "text": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+      }
+    ]
+  },
+  {
+    "customer_id": "W03",
+    "turns": [
+      {
+        "who": "agent",
+        "text": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "who": "customer",
+        "text": "[key 1]"
+      },
+      {
+        "who": "agent",
+        "text": "Thank you, your visit is noted as confirmed."
+      }
+    ]
+  }
+]
