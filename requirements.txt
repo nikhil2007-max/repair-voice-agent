@@ -1,0 +1,9 @@
+langgraph
+langchain
+langchain-openai
+langsmith
+pydantic
+scikit-learn
+python-dotenv
+pymongo
+pytest

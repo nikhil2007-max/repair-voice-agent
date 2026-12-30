@@ -1,0 +1,39 @@
+
+SCHEDULE
+  Ravi    09:00-11:00  C01 Asha    hold      Customer pressed a wrong key twice; confirm manually before dispatch
+  Ravi    11:00-13:00  C04 Deepak  hold      Time preference is unclear; confirm an exact slot
+  Ravi    14:00-16:00  C07 Gita    confirmed Customer confirmed the booked slot
+  Ravi    16:00-18:00  C09 Isha    confirmed Customer confirmed the booked slot
+  Imran   09:00-11:00  C02 Bharat  hold      Customer did not answer twice; confirm manually before dispatch
+  Imran   11:00-13:00  W01 Kiran   confirmed Waiting list priority 1, confirmed on call
+  Imran   14:00-16:00  C08 Harish  hold      Asked not to be called; check if the visit still stands using a non-automated channel
+  Imran   16:00-18:00  C05 Esha    confirmed Moved from 11:00-13:00 at customer's request
+  Sunita  09:00-11:00  C03 Charu   hold      Pressed 1 but then said they will not be home
+  Sunita  11:00-13:00  C06 Farhan  hold      Safety risk reported (burning/smoke/shock); call now
+  Sunita  14:00-16:00  -- free
+  Sunita  16:00-18:00  W03 Manoj   confirmed Waiting list priority 3, confirmed on call
+
+HUMAN QUEUE (urgent first)
+  [urgent] C06: Safety risk reported (burning/smoke/shock); call now
+  [normal] C01: Customer pressed a wrong key twice; confirm manually before dispatch
+  [normal] C02: Customer did not answer twice; confirm manually before dispatch
+  [normal] C03: Pressed 1 but then said they will not be home
+  [normal] C04: Time preference is unclear; confirm an exact slot
+  [normal] C07: Question not in FAQ: How much will the repair cost?
+  [normal] C08: Asked not to be called; check if the visit still stands using a non-automated channel
+
+DECISIONS
+  C10: slot freed - Customer cancelled
+  C01: hold: do not dispatch - Customer pressed a wrong key twice; confirm manually before dispatch
+  C02: hold: do not dispatch - Customer did not answer twice; confirm manually before dispatch
+  C03: hold: do not dispatch - Pressed 1 but then said they will not be home
+  C04: hold: do not dispatch - Time preference is unclear; confirm an exact slot
+  C05: moved - Moved from 11:00-13:00 at customer's request
+  C06: hold: do not dispatch - Safety risk reported (burning/smoke/shock); call now
+  C07: confirmed - Customer confirmed the booked slot
+  C08: hold: do not dispatch - Asked not to be called; check if the visit still stands using a non-automated channel
+  C09: confirmed - Customer confirmed the booked slot
+  W01: booked from waiting list - Waiting list priority 1, confirmed on call
+  W02: stays off schedule - Did not confirm the offered slot
+  W03: booked from waiting list - Waiting list priority 3, confirmed on call
+  W04: still waiting - No open slot matched their preference
